@@ -48,10 +48,8 @@ const PHOTOS = [
 ];
 
 const pad = n => String(n).padStart(2, '0');
-// Cambia PHOTO_VERSION quando sostituisci le foto: i browser scaricano quelle nuove.
-const PHOTO_VERSION = 2;
-const photoSrc = i => `img/auto-${pad(i + 1)}.jpeg?v=${PHOTO_VERSION}`;
-const thumbSrc = i => `img/thumbs/auto-${pad(i + 1)}.jpg?v=${PHOTO_VERSION}`;
+const photoSrc = i => `img/auto-${pad(i + 1)}.jpeg`;
+const thumbSrc = i => `img/thumbs/auto-${pad(i + 1)}.jpg`;
 
 const $ = sel => document.querySelector(sel);
 const $$ = sel => [...document.querySelectorAll(sel)];
