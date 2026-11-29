@@ -27,7 +27,8 @@ Non servono dipendenze npm o compilazione. Per GitHub Pages usare il ramo `gh-pa
 
 - `index.html`: testi e schede auto. Prezzi e disponibilità sono su richiesta; confermare modelli e dati commerciali con il titolare.
 - `js/main.js`: configurazione `CONTACT` per WhatsApp (numero internazionale, solo cifre), email e indirizzo confermati. Se non sono compilati, la richiesta si scarica come file di testo e non viene inviata. Con WhatsApp/email configurati si apre il servizio per confermare l’invio. Nessun dato viene conservato dal sito.
-- `img/`: tutte le 16 foto, logo e immagine promozionale originali; `img/thumbs/` contiene copie leggere delle foto per la galleria 3D.
+- `img/`: le 16 foto usate dal sito, logo e immagine promozionale. Negli esterni la strada è sostituita da uno showroom con il logo; l'auto resta quella della foto vera (stessa posizione, nessun ritocco locale, solo una correzione uniforme di luce). Gli scatti originali sono in `img/originali/`, i ritagli delle auto in `img/maschere/`, copie leggere per la galleria 3D in `img/thumbs/`.
+- `strumenti/showroom.py`: crea le foto in showroom (`pip install opencv-python-headless numpy`, poi `python3 strumenti/showroom.py`). Per una foto nuova: originale in `img/originali/`, maschera con `rembg` (modello `birefnet-general`) in `img/maschere/`, poi aumentare `PHOTO_VERSION` in `js/main.js` e il `?v=` delle immagini in `index.html`.
 - `css/style.css`: colori, font e animazioni sono in cima al file come variabili; layout responsive con supporto al movimento ridotto.
 
 Prima dell’uso commerciale completare recapiti e dati aziendali effettivi. Non sono presenti prezzi, garanzie, recensioni o informazioni societarie inventati.
