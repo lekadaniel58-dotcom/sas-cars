@@ -27,7 +27,8 @@ Non servono dipendenze npm o compilazione. Per GitHub Pages usare il ramo `gh-pa
 
 - `index.html`: testi e schede auto. Prezzi e disponibilità sono su richiesta; confermare modelli e dati commerciali con il titolare.
 - `js/main.js`: configurazione `CONTACT` per WhatsApp (numero internazionale, solo cifre), email e indirizzo confermati. Se non sono compilati, la richiesta si scarica come file di testo e non viene inviata. Con WhatsApp/email configurati si apre il servizio per confermare l’invio. Nessun dato viene conservato dal sito.
-- `img/`: tutte le 16 foto, logo e immagine promozionale originali; `img/thumbs/` contiene copie leggere delle foto per la galleria 3D.
+- `img/`: le 16 foto ritoccate, logo e immagine promozionale. Gli scatti originali, mai modificati, sono in `img/originali/`; `img/thumbs/` contiene copie leggere per la galleria 3D.
+- `strumenti/ritocco.py`: ritocco fotografico (rumore, bilanciamento del bianco, ombre, contrasto, toni, nitidezza, inquadratura). Per nuove foto: metterle in `img/originali/` con lo stesso schema di nome, poi `pip install opencv-python-headless numpy` e `python3 strumenti/ritocco.py`; infine aumentare `PHOTO_VERSION` in `js/main.js` e il `?v=` delle immagini in `index.html`. Il ritocco non cambia l'auto: niente graffi cancellati o colori diversi.
 - `css/style.css`: colori, font e animazioni sono in cima al file come variabili; layout responsive con supporto al movimento ridotto.
 
 Prima dell’uso commerciale completare recapiti e dati aziendali effettivi. Non sono presenti prezzi, garanzie, recensioni o informazioni societarie inventati.
